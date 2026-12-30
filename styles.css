@@ -1762,7 +1762,37 @@ button {
 }
 
 .form-feedback.show {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.form-feedback__link {
+  color: #0f5132;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.quick-call-status {
+  display: none;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #dcfce7;
+  text-align: right;
+}
+
+.quick-call-status.show {
   display: block;
+}
+
+.quick-call-status a {
+  color: var(--gold);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ==========================================================================

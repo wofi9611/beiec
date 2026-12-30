@@ -9,6 +9,26 @@
   const PHONE_RAW = "212662771956";
   const PHONE_DISPLAY = "+212 6 62 77 19 56";
 
+  const buildWaUrl = (text) =>
+    `https://wa.me/${PHONE_RAW}?text=${encodeURIComponent(text)}`;
+
+  const isMobileDevice = () =>
+    /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "");
+
+  const openWhatsApp = (text) => {
+    const waUrl = buildWaUrl(text);
+    if (isMobileDevice()) {
+      window.location.href = waUrl;
+      return { waUrl, opened: true };
+    }
+    const win = window.open(waUrl, "_blank");
+    if (win) {
+      win.opener = null;
+      return { waUrl, opened: true };
+    }
+    return { waUrl, opened: false };
+  };
+
   /* ------------------------------------------------------------------------
      1. Header Scroll Elevation & Mobile Drawer
      ------------------------------------------------------------------------ */
@@ -136,6 +156,7 @@
      3. Quick Callback Mini-Form (First Page Instant Call Request)
      ------------------------------------------------------------------------ */
   const quickCallForm = document.getElementById("quickCallForm");
+  const quickCallStatus = document.getElementById("quickCallStatus");
   quickCallForm?.addEventListener("submit", (e) => {
     e.preventDefault();
     const phoneInput = document.getElementById("quickPhone");
@@ -145,7 +166,22 @@
       return;
     }
     const msg = `Bonjour BEIEC, merci de me rappeler rapidement au ${num} concernant un projet d'étude.`;
-    window.open(`https://wa.me/${PHONE_RAW}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    const { waUrl, opened } = openWhatsApp(msg);
+    if (quickCallStatus) {
+      quickCallStatus.innerHTML = "";
+      const textNode = document.createTextNode(
+        opened
+          ? "WhatsApp s'est ouvert avec votre demande de rappel. "
+          : "Le navigateur a bloqué l'onglet WhatsApp. "
+      );
+      const link = document.createElement("a");
+      link.href = waUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "Ouvrir WhatsApp →";
+      quickCallStatus.append(textNode, link);
+      quickCallStatus.classList.add("show");
+    }
   });
 
   /* ------------------------------------------------------------------------
@@ -264,7 +300,7 @@
     ];
 
     if (prepared.length) {
-      lines.push(`• Éléments préparés : ${prepared.length}/4`);
+      lines.push(`• Éléments préparés (${prepared.length}/4) : ${prepared.join(", ")}`);
     }
     if (details) {
       lines.push("", "Précisions :", details);
@@ -281,9 +317,21 @@
   devisForm?.addEventListener("change", updateLivePreview);
   updateLivePreview();
 
-  const showFeedback = (msg) => {
+  const showFeedback = (msg, waUrl = "") => {
     if (!feedback) return;
-    feedback.textContent = msg;
+    feedback.innerHTML = "";
+    const p = document.createElement("span");
+    p.textContent = msg;
+    feedback.appendChild(p);
+    if (waUrl) {
+      const link = document.createElement("a");
+      link.href = waUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.className = "form-feedback__link";
+      link.textContent = "Ouvrir WhatsApp manuellement →";
+      feedback.appendChild(link);
+    }
     feedback.classList.add("show");
   };
 
@@ -294,14 +342,18 @@
       return;
     }
     const text = buildDevisText();
-    window.open(
-      `https://wa.me/${PHONE_RAW}?text=${encodeURIComponent(text)}`,
-      "_blank",
-      "noopener,noreferrer"
-    );
-    showFeedback(
-      `Votre demande de devis a été ouverte dans WhatsApp pour envoi direct à BEIEC (${PHONE_DISPLAY}).`
-    );
+    const { waUrl, opened } = openWhatsApp(text);
+    if (opened) {
+      showFeedback(
+        `Votre demande de devis est prête dans WhatsApp (${PHONE_DISPLAY}). Appuyez simplement sur « Envoyer » dans WhatsApp. `,
+        waUrl
+      );
+    } else {
+      showFeedback(
+        `Votre navigateur a bloqué l'ouverture automatique. Cliquez sur le lien ci-dessous pour envoyer votre devis sur WhatsApp (${PHONE_DISPLAY}) : `,
+        waUrl
+      );
+    }
   });
 
   copyBtn?.addEventListener("click", async () => {
