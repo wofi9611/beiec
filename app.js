@@ -101,7 +101,7 @@
 
     let current = 0;
     let timer = null;
-    const INTERVAL = 5500;
+    const INTERVAL = 3000;
 
     const showSlide = (index) => {
       current = (index + slides.length) % slides.length;
