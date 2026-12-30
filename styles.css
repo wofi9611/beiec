@@ -564,6 +564,11 @@ button {
   color: #38bdf8;
 }
 
+.hero__title--devis {
+  font-size: clamp(2rem, 4.6vw, 3.75rem);
+  margin-bottom: 14px;
+}
+
 .hero__subtitle {
   font-size: clamp(1.02rem, 1.35vw, 1.2rem);
   line-height: 1.68;
@@ -1976,6 +1981,49 @@ button {
 @media (max-width: 680px) {
   .header__actions .btn {
     display: none;
+  }
+  .hero {
+    min-height: auto;
+  }
+  .hero__content {
+    padding-top: 34px;
+    padding-bottom: 28px;
+  }
+  .hero__pill {
+    font-size: 10.5px;
+    padding: 6px 12px;
+    letter-spacing: 0.06em;
+    margin-bottom: 16px;
+  }
+  .hero__title {
+    font-size: clamp(1.65rem, 7.2vw, 2.05rem);
+    line-height: 1.1;
+    margin-bottom: 14px;
+  }
+  .hero__title--devis {
+    font-size: clamp(1.6rem, 6.8vw, 1.95rem);
+  }
+  .hero__subtitle {
+    font-size: 0.92rem;
+    line-height: 1.58;
+    margin-bottom: 22px;
+  }
+  .hero__actions {
+    gap: 10px;
+  }
+  .hero__actions .btn {
+    padding: 11px 18px;
+    font-size: 13px;
+  }
+  .slide-card {
+    padding: 16px 18px;
+  }
+  .slide-card__title {
+    font-size: 16px;
+  }
+  .slide-card__desc {
+    font-size: 12.5px;
+    margin-bottom: 12px;
   }
   .quick-bar__grid,
   .stats-row,
