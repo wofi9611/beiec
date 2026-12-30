@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BEIEC — Bureau d'Études Ingénierie Environnement et Consultation | Maroc</title>
+  <meta name="description" content="BEIEC — Cabinet d'ingénierie, de conseil et d'études économiques agréé par l'État, intervenant partout au Maroc. Génie civil, études d'impact environnemental et études économiques." />
+  <meta name="theme-color" content="#05111d" />
+  <link rel="icon" type="image/jpeg" href="assets/beiec-logo-white.jpg" />
+
+  <!-- New Bold Engineering Fonts: Sora + Manrope + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Bold Midnight Navy Navigation Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#accueil" class="brand" aria-label="BEIEC — Accueil">
+        <span class="brand__logo-box">
+          <img src="assets/beiec-logo-white.jpg" alt="Logo BEIEC" />
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">BEIEC</span>
+          <span class="brand__tag">Ingénierie · Maroc</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#accueil" class="nav__link active">Accueil</a>
+        <a href="#cabinet" class="nav__link">Cabinet</a>
+        <a href="#expertises" class="nav__link">Expertises</a>
+        <a href="#chantier" class="nav__link">Chantiers</a>
+        <a href="#methode" class="nav__link">Méthode</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+212662771956" class="header__tel" aria-label="Appeler BEIEC">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +212 6 62 77 19 56
+        </a>
+        <a href="/devis" class="btn btn--gold btn--sm">Demander un devis</a>
+        <button class="burger" id="burgerBtn" type="button" aria-label="Ouvrir le menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <div>
+        <div class="drawer__top">
+          <span class="brand__name">BEIEC</span>
+          <button class="drawer__close" id="drawerClose" type="button" aria-label="Fermer">×</button>
+        </div>
+        <nav class="drawer__links" aria-label="Menu mobile">
+          <a href="#accueil">Accueil</a>
+          <a href="#cabinet">Cabinet</a>
+          <a href="#expertises">Expertises</a>
+          <a href="#chantier">Chantiers</a>
+          <a href="#methode">Méthode</a>
+          <a href="/devis">Demander un devis</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="drawer__foot">
+        <a href="tel:+212662771956" class="btn btn--gold btn--full">Appeler : +212 6 62 77 19 56</a>
+        <a href="https://wa.me/212662771956" target="_blank" rel="noopener noreferrer" class="btn btn--emerald btn--full">WhatsApp Direct</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- =================================================================
+         AUTO-ROLLING FULL-BLEED HERO (Chantiers & Engineers in Action)
+         ================================================================= -->
+    <section class="hero" id="accueil">
+      <div class="hero__slides" aria-live="polite">
+        <div class="hero__slide active">
+          <img src="assets/chantier-structure.jpg" alt="Équipe d'ingénieurs en casques sur un chantier de génie civil en béton armé" />
+        </div>
+        <div class="hero__slide">
+          <img src="assets/chantier-survey.jpg" alt="Travaux de structure métallique et coffrage sur chantier" />
+        </div>
+        <div class="hero__slide">
+          <img src="assets/environment-atlas.jpg" alt="Ouvrage d'art et aménagement hydraulique durable au Maroc" />
+        </div>
+        <div class="hero__slide">
+          <img src="assets/chantier-plans-pro.jpg" alt="Ingénieur analysant des plans d'exécution et coupes techniques" />
+        </div>
+        <div class="hero__slide">
+          <img src="assets/chantier-site.jpg" alt="Ferraillage et travaux de génie civil sur dalle béton" />
+        </div>
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__inner">
+          <div>
+            <div class="hero__pill">
+              <span class="hero__pill-dot" aria-hidden="true"></span>
+              Agréé par l'État · Partout au Maroc
+            </div>
+
+            <h1 class="hero__title">
+              L'ingénierie <span class="highlight-gold">solide</span><br />
+              pour vos projets <span class="highlight-blue">durables</span>
+            </h1>
+
+            <p class="hero__subtitle">
+              <strong>BEIEC</strong> — Bureau d'Études Ingénierie Environnement et Consultation — accompagne vos chantiers partout au Maroc en génie civil, études d'impact environnemental et conseil économique.
+            </p>
+
+            <div class="hero__actions">
+              <a href="/devis" class="btn btn--gold">
+                Demander un devis
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="tel:+212662771956" class="btn btn--emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Appeler maintenant
+              </a>
+              <a href="#chantier" class="btn btn--outline-white">Voir nos chantiers</a>
+            </div>
+          </div>
+
+          <!-- Active Slide Caption & Controls -->
+          <div class="slide-card">
+            <div class="slide-card__top">
+              <span>Sur le terrain</span>
+              <span id="slideCounter">01 / 05</span>
+            </div>
+            <h2 class="slide-card__title" id="slideTitle">Équipe d'ingénieurs sur chantier</h2>
+            <p class="slide-card__desc" id="slideDesc">Direction technique, contrôle de ferraillage et suivi d'exécution d'ouvrages en béton armé.</p>
+            <div class="slide-controls">
+              <button type="button" class="slide-arrow" id="slidePrev" aria-label="Image précédente">‹</button>
+              <div class="slide-dots" role="tablist" aria-label="Sélection de diapositive">
+                <button type="button" class="slide-dot active" aria-label="Image 1"></button>
+                <button type="button" class="slide-dot" aria-label="Image 2"></button>
+                <button type="button" class="slide-dot" aria-label="Image 3"></button>
+                <button type="button" class="slide-dot" aria-label="Image 4"></button>
+                <button type="button" class="slide-dot" aria-label="Image 5"></button>
+              </div>
+              <button type="button" class="slide-arrow" id="slideNext" aria-label="Image suivante">›</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         QUICK CALL / QUICK DEVIS / CALLBACK BAR (Right on Page 1)
+         ================================================================= -->
+    <section class="quick-bar" aria-label="Actions rapides et rappel immédiat">
+      <div class="container">
+        <div class="quick-bar__grid">
+          <a href="tel:+212662771956" class="quick-item">
+            <span class="quick-item__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <span>
+              <span class="quick-item__label" style="display:block;">Appel direct</span>
+              <span class="quick-item__val">+212 6 62 77 19 56</span>
+            </span>
+          </a>
+
+          <a href="https://wa.me/212662771956?text=Bonjour%20BEIEC%2C%20je%20souhaite%20un%20renseignement%20rapide." target="_blank" rel="noopener noreferrer" class="quick-item quick-item--wa">
+            <span class="quick-item__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </span>
+            <span>
+              <span class="quick-item__label" style="display:block;">WhatsApp</span>
+              <span class="quick-item__val">Écrire en 1 clic</span>
+            </span>
+          </a>
+
+          <a href="/devis" class="quick-item quick-item--devis">
+            <span class="quick-item__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>
+            </span>
+            <span>
+              <span class="quick-item__label" style="display:block;">Estimation</span>
+              <span class="quick-item__val">Page Devis →</span>
+            </span>
+          </a>
+
+          <form class="quick-call" id="quickCallForm">
+            <input id="quickPhone" type="tel" placeholder="Rappel rapide : votre n° +212..." aria-label="Votre numéro pour rappel rapide" required />
+            <button type="submit" class="btn btn--blue btn--sm">Me rappeler</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         LE CABINET
+         ================================================================= -->
+    <section class="section section--white" id="cabinet">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-media__main">
+              <img src="assets/studio-engineering.jpg" alt="Bureau d'études BEIEC — plans techniques et maquette" />
+            </div>
+            <div class="about-media__stat">
+              <strong>Agréé</strong>
+              <span>par l'État · Couverture nationale</span>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <div class="kicker">Le Cabinet</div>
+            <h2 class="sec-title">Un partenaire technique <span>fiable</span> partout au Maroc</h2>
+            <p>
+              <strong>BEIEC (Bureau d'Études Ingénierie Environnement et Consultation)</strong> est un cabinet d'ingénierie, de conseil et d'études économiques spécialisé dans le <strong>génie civil</strong> et l'<strong>environnement</strong>.
+            </p>
+            <p>
+              Nous accompagnons les maîtres d'ouvrage publics et privés, promoteurs, architectes et industriels à travers l'ensemble du Maroc, depuis le premier cadrage jusqu'aux dossiers d'autorisation de construire ou d'exploitation.
+            </p>
+
+            <div class="stats-row">
+              <div class="stat-box stat-box--green">
+                <div class="stat-box__val">Agréé</div>
+                <div class="stat-box__lbl">Statut officiel de l'État</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-box__val">12 Régions</div>
+                <div class="stat-box__lbl">Tout le Maroc couvert</div>
+              </div>
+              <div class="stat-box stat-box--gold">
+                <div class="stat-box__val">3 Pôles</div>
+                <div class="stat-box__lbl">Civil · Env. · Économie</div>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="/devis" class="btn btn--navy">Lancer mon devis →</a>
+              <a href="tel:+212662771956" class="btn btn--outline-navy">+212 6 62 77 19 56</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         EXPERTISES (Rich Vibrant Navy Band)
+         ================================================================= -->
+    <section class="section section--navy" id="expertises">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="kicker kicker--light">Nos Expertises</div>
+            <h2 class="sec-title sec-title--light">Trois pôles <span>complémentaires</span> pour sécuriser vos projets</h2>
+          </div>
+          <p class="sec-lead sec-lead--light">
+            Des études précises, conformes aux normes marocaines et prêtes pour vos démarches administratives et vos chantiers.
+          </p>
+        </div>
+
+        <div class="exp-grid">
+          <article class="exp-card exp-card--blue reveal">
+            <div class="exp-card__img">
+              <img src="assets/chantier-structure.jpg" alt="Étude de génie civil et suivi de structure sur chantier" />
+              <span class="exp-card__num">01 · GÉNIE CIVIL</span>
+            </div>
+            <div class="exp-card__body">
+              <h3 class="exp-card__title">Génie Civil &amp; Structures</h3>
+              <p class="exp-card__desc">Conception, dimensionnement et calcul complet de vos bâtiments et infrastructures.</p>
+              <ul class="exp-card__list">
+                <li>Structures en béton armé &amp; charpente</li>
+                <li>Bâtiments résidentiels, tertiaires &amp; industriels</li>
+                <li>Voirie et Réseaux Divers (VRD)</li>
+                <li>Diagnostic &amp; renforcement d'ouvrages</li>
+              </ul>
+              <a href="/devis?type=civil" class="exp-card__link">Demander un devis civil →</a>
+            </div>
+          </article>
+
+          <article class="exp-card exp-card--green reveal">
+            <div class="exp-card__img">
+              <img src="assets/environment-atlas.jpg" alt="Étude d'impact environnemental et aménagement durable" />
+              <span class="exp-card__num">02 · ENVIRONNEMENT</span>
+            </div>
+            <div class="exp-card__body">
+              <h3 class="exp-card__title">Environnement &amp; Impact</h3>
+              <p class="exp-card__desc">Maîtrise réglementaire et préservation des milieux naturels pour une exploitation pérenne.</p>
+              <ul class="exp-card__list">
+                <li>Études d'Impact sur l'Environnement (EIE)</li>
+                <li>Dossiers d'autorisation d'exploitation</li>
+                <li>Plans de gestion &amp; suivi environnemental</li>
+                <li>Gestion de l'eau &amp; assainissement</li>
+              </ul>
+              <a href="/devis?type=env" class="exp-card__link">Demander un devis environnement →</a>
+            </div>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-card__img">
+              <img src="assets/chantier-plans-pro.jpg" alt="Conseil et études économiques pour projets de construction" />
+              <span class="exp-card__num">03 · ÉCONOMIE</span>
+            </div>
+            <div class="exp-card__body">
+              <h3 class="exp-card__title">Conseil &amp; Études Économiques</h3>
+              <p class="exp-card__desc">Optimisation budgétaire, chiffrage rigoureux et accompagnement décisionnel.</p>
+              <ul class="exp-card__list">
+                <li>Faisabilité technico-économique</li>
+                <li>Métrés, estimatifs &amp; bordereaux des prix</li>
+                <li>Cahiers des charges (CPS / BPDE)</li>
+                <li>Suivi financier &amp; optimisation des coûts</li>
+              </ul>
+              <a href="/devis?type=eco" class="exp-card__link">Demander un devis conseil →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SUR LE CHANTIER — Gallery & Lightbox
+         ================================================================= -->
+    <section class="section section--surface" id="chantier">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="kicker">Sur le terrain</div>
+            <h2 class="sec-title">Nos ingénieurs <span>au cœur du chantier</span></h2>
+          </div>
+          <p class="sec-lead">
+            Du bureau d'études jusqu'au contrôle d'exécution sur site — cliquez sur une photo pour l'agrandir.
+          </p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <div class="gal-tile gal-tile--wide">
+            <img src="assets/chantier-structure.jpg" alt="Équipe d'ingénieurs inspectant un chantier de dalle béton et ferraillage" />
+            <div class="gal-tile__cap">
+              <span class="gal-tile__tag">Direction de chantier</span>
+              <div class="gal-tile__title">Inspection structurelle &amp; coordination d'équipes</div>
+            </div>
+          </div>
+
+          <div class="gal-tile gal-tile--mid">
+            <img src="assets/chantier-survey.jpg" alt="Ingénieur / technicien en casque sur structure métallique" />
+            <div class="gal-tile__cap">
+              <span class="gal-tile__tag">Exécution &amp; sécurité</span>
+              <div class="gal-tile__title">Contrôle d'avancement sur site</div>
+            </div>
+          </div>
+
+          <div class="gal-tile gal-tile--third">
+            <img src="assets/chantier-site.jpg" alt="Travaux de ferraillage et béton sur dalle de chantier" />
+            <div class="gal-tile__cap">
+              <span class="gal-tile__tag">Génie civil</span>
+              <div class="gal-tile__title">Ferraillage &amp; ouvrages béton</div>
+            </div>
+          </div>
+
+          <div class="gal-tile gal-tile--third">
+            <img src="assets/chantier-plans-pro.jpg" alt="Élaboration de plans d'exécution et coupes techniques" />
+            <div class="gal-tile__cap">
+              <span class="gal-tile__tag">Bureau technique</span>
+              <div class="gal-tile__title">Plans &amp; notes de calcul</div>
+            </div>
+          </div>
+
+          <div class="gal-tile gal-tile--third">
+            <img src="assets/hero-architecture.jpg" alt="Bâtiment contemporain et aménagement durable" />
+            <div class="gal-tile__cap">
+              <span class="gal-tile__tag">Ouvrages finis</span>
+              <div class="gal-tile__title">Architecture &amp; durabilité</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Aperçu photo">
+      <div class="lightbox__box">
+        <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Fermer">×</button>
+        <img id="lightboxImg" src="" alt="" />
+        <div class="lightbox__caption" id="lightboxCap"></div>
+      </div>
+    </div>
+
+    <!-- =================================================================
+         MÉTHODE
+         ================================================================= -->
+    <section class="section section--white" id="methode">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="kicker">Méthodologie</div>
+            <h2 class="sec-title">Un accompagnement <span>clair et rapide</span></h2>
+          </div>
+          <p class="sec-lead">
+            Une démarche structurée en 4 étapes pour livrer des dossiers rigoureux dans le respect de vos délais.
+          </p>
+        </div>
+
+        <div class="method-grid">
+          <div class="method-card reveal">
+            <div class="method-card__num">01</div>
+            <h3 class="method-card__title">Cadrage du besoin</h3>
+            <p class="method-card__text">Identification du type d'étude, de la localisation, de la superficie et des pièces disponibles.</p>
+          </div>
+          <div class="method-card reveal">
+            <div class="method-card__num">02</div>
+            <h3 class="method-card__title">Études &amp; Ingénierie</h3>
+            <p class="method-card__text">Réalisation des calculs, analyses environnementales ou estimations économiques selon les normes en vigueur.</p>
+          </div>
+          <div class="method-card reveal">
+            <div class="method-card__num">03</div>
+            <h3 class="method-card__title">Contrôle qualité</h3>
+            <p class="method-card__text">Vérification complète des plans, notes et rapports avant dépôt administratif ou lancement travaux.</p>
+          </div>
+          <div class="method-card reveal">
+            <div class="method-card__num">04</div>
+            <h3 class="method-card__title">Livraison &amp; Suivi</h3>
+            <p class="method-card__text">Remise ponctuelle des livrables pour vos autorisations de construire ou d'exploitation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         DEDICATED DEVIS PAGE BANNER
+         ================================================================= -->
+    <section class="section section--surface" style="padding-block: clamp(48px, 6vw, 76px);">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <div class="kicker kicker--light">Estimation rapide &amp; précise</div>
+            <h2 class="cta-banner__title">Prêt à démarrer ?<br />Demandez votre <span>devis en ligne</span></h2>
+            <p class="cta-banner__text">
+              Retrouvez notre page dédiée avec la liste des 4 éléments à préparer, le formulaire guidé et l'envoi direct sur WhatsApp.
+            </p>
+          </div>
+          <div class="cta-banner__actions">
+            <a href="/devis" class="btn btn--gold">Ouvrir la page Devis →</a>
+            <a href="tel:+212662771956" class="btn btn--outline-white">Appeler : +212 6 62 77 19 56</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         CONTACT (Single discreet address mention + Map)
+         ================================================================= -->
+    <section class="section section--white" id="contact">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="kicker">Contact</div>
+            <h2 class="sec-title">Parlons de votre <span>projet</span></h2>
+          </div>
+          <p class="sec-lead">
+            Intervention sur l'ensemble du Maroc. Appelez-nous directement ou utilisez notre page dédiée pour décrire votre demande.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div>
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <div class="contact-item__lbl">Téléphone &amp; WhatsApp</div>
+                  <div class="contact-item__val"><a href="tel:+212662771956">+212 6 62 77 19 56</a></div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon contact-item__icon--blue" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <div class="contact-item__lbl">Siège &amp; Adresse</div>
+                  <div class="contact-item__val">Bureau n° 16, 3ᵉ étage, Immeuble Friouato, Rue de Fès-Meknès, Taza</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon contact-item__icon--green" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <div>
+                  <div class="contact-item__lbl">Agrément &amp; Zone</div>
+                  <div class="contact-item__val">Agréé par l'État · Partout au Maroc</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="/devis" class="btn btn--gold">Demander un devis</a>
+              <a href="https://wa.me/212662771956" target="_blank" rel="noopener noreferrer" class="btn btn--emerald">WhatsApp Direct</a>
+            </div>
+          </div>
+
+          <div class="map-wrap reveal">
+            <iframe
+              title="Localisation du cabinet BEIEC"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Immeuble%20Friouato%20Rue%20de%20Fes%20Meknes%20Taza%20Maroc&t=&z=15&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+            <div class="map-wrap__bar">
+              <span>Immeuble Friouato, Rue de Fès-Meknès</span>
+              <a href="https://maps.google.com/?q=Immeuble+Friouato+Rue+de+Fes+Meknes+Taza+Maroc" target="_blank" rel="noopener noreferrer">Ouvrir dans Maps →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="#accueil" class="footer__logo">
+            <img src="assets/beiec-logo-white.jpg" alt="Logo BEIEC" />
+            <span>BEIEC</span>
+          </a>
+          <p class="footer__desc">
+            Bureau d'Études Ingénierie Environnement et Consultation. Cabinet agréé par l'État intervenant partout au Maroc.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#cabinet">Cabinet</a></li>
+            <li><a href="#expertises">Expertises</a></li>
+            <li><a href="#chantier">Chantiers</a></li>
+            <li><a href="/devis">Demander un devis</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Expertises</h4>
+          <ul>
+            <li><a href="/devis?type=civil">Génie civil &amp; Structures</a></li>
+            <li><a href="/devis?type=civil">Voirie &amp; VRD</a></li>
+            <li><a href="/devis?type=env">Impact environnemental</a></li>
+            <li><a href="/devis?type=eco">Études économiques</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+212662771956" style="color:#fff;font-weight:700;">+212 6 62 77 19 56</a></li>
+            <li>Bureau n° 16, 3ᵉ étage, Immeuble Friouato, Rue de Fès-Meknès, Taza</li>
+            <li><a href="https://wa.me/212662771956" target="_blank" rel="noopener noreferrer" style="color:#4ade80;font-weight:700;">WhatsApp Direct →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> BEIEC — Tous droits réservés</span>
+        <span>Agréé par l'État · Intervention Nationale — Maroc</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Dual Quick Dock (Call + WhatsApp) -->
+  <div class="quick-dock" aria-label="Contact rapide">
+    <a href="tel:+212662771956" class="dock-btn dock-btn--call" aria-label="Appeler BEIEC">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Appeler</span>
+    </a>
+    <a href="https://wa.me/212662771956?text=Bonjour%20BEIEC%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener noreferrer" class="dock-btn dock-btn--wa" aria-label="WhatsApp BEIEC">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
